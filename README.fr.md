@@ -2,6 +2,7 @@
 
 [English](./README.md) · **Français**
 
+[![CI](https://github.com/pollinea/pollinea-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/pollinea/pollinea-research-tools/actions/workflows/ci.yml)
 [![Licence : MIT](https://img.shields.io/badge/Licence-MIT-blue.svg)](./LICENSE)
 [![Zéro dépendance runtime](https://img.shields.io/badge/d%C3%A9pendances%20runtime-0-brightgreen.svg)](./package.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8%2B-3178C6.svg)](./tsconfig.json)
