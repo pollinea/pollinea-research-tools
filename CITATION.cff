@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "pollinea-research-tools: Pure TypeScript Browser Engines for Academic Research Integrity & Open Science (OT01–OT09)"
+message: "If you use these research engines in your studies, teaching, or workflows, please cite this software using the metadata below."
+type: software
+version: 1.0.0
+date-released: "2026-04-17"
+license: MIT
+authors:
+  - family-names: "Plante"
+    given-names: "Benoit"
+    affiliation: "Pollinea Académie"
+repository-code: "https://github.com/pollinea/pollinea-research-tools"
+url: "https://academie.pollinea.app/outils"
+abstract: >-
+  Zero-runtime-dependency TypeScript engines powering the nine client-side open
+  research micro-tools of Pollinea Académie (OT01–OT09): bibliographic DOI and
+  retraction verification via OpenAlex/Crossref, 12-word verbatim overlap guard,
+  exact Cohen's Kappa and Krippendorff's Alpha inter-rater reliability,
+  bilingual AI transparency disclosure generation, cell suppression (< 5) and
+  microdata risk detection, APA 7 statistical and ghost-number auditing,
+  single-transcript segmentation and quick de-identification, 7-section Data
+  Management Plan authoring with OSF Registries export, SHA-256 checksums and
+  browser-native OOXML .docx generation, and deterministic grant alignment
+  pre-auditing.
+keywords:
+  - open science
+  - research integrity
+  - TypeScript
+  - bibliometrics
+  - inter-rater reliability
+  - Cohen's Kappa
+  - Krippendorff's Alpha
+  - APA 7
+  - statistical disclosure control
+  - data management plan
+  - OSF Registries
+  - grant alignment

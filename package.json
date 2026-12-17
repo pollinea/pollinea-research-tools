@@ -1,0 +1,62 @@
+{
+  "name": "pollinea-research-tools",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure TypeScript browser engines for academic research integrity, qualitative/quantitative analysis, DMP authoring, and grant alignment (OT01–OT09).",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Benoit Plante",
+    "url": "https://academie.pollinea.app"
+  },
+  "homepage": "https://academie.pollinea.app/outils",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pollinea/pollinea-research-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pollinea/pollinea-research-tools/issues"
+  },
+  "keywords": [
+    "academic-research",
+    "open-science",
+    "research-integrity",
+    "bibliometrics",
+    "openalex",
+    "crossref",
+    "inter-rater-reliability",
+    "cohens-kappa",
+    "krippendorff-alpha",
+    "apa7",
+    "cell-suppression",
+    "transcript-deidentification",
+    "data-management-plan",
+    "osf-registries",
+    "grant-alignment",
+    "typescript",
+    "browser-native"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./browser-docx": "./src/browser-docx.ts",
+    "./reference-audit": "./src/reference-audit.ts",
+    "./verbatim-guard": "./src/verbatim-guard.ts",
+    "./inter-rater": "./src/inter-rater.ts",
+    "./ai-disclosure": "./src/ai-disclosure.ts",
+    "./table-masking": "./src/table-masking.ts",
+    "./apa-number-guard": "./src/apa-number-guard.ts",
+    "./transcript-segmenter": "./src/transcript-segmenter.ts",
+    "./dmp-builder": "./src/dmp-builder.ts",
+    "./grant-matrix": "./src/grant-matrix.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
