@@ -2,6 +2,7 @@
 
 **English** · [Français](./README.fr.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25362765.svg)](https://doi.org/10.5281/zenodo.25362765)
 [![CI](https://github.com/pollinea/pollinea-research-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/pollinea/pollinea-research-tools/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Zero Runtime Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen.svg)](./package.json)
